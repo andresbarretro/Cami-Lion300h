@@ -1,0 +1,17 @@
+<form [formGroup]="formdata" (ngSubmit)="onSubmit()">
+  <h1>
+    registrar categoria
+  </h1>
+  <div class="field">
+    <label for="nombre-categoria">Nombre de la Categoria</label>
+    <input type="text" placeholder="Nombre de la categoria" id="nombre-categoria" formControlName="nombre">
+  </div>
+  <div class="field">
+    <label for="descripcion-Categoria">Descripcion</label>
+    <textarea formControlName="descripcion" id="descripcion-Categoria" placeholder="Descripcion de la categoria"></textarea>
+  </div>
+  <div class="field buttons">
+    <button type="submit" >Guardar</button>
+    <button type="reset" >Cancelar</button>
+  </div>
+</form>
